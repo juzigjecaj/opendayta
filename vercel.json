@@ -3,6 +3,18 @@
     { "source": "/case-studies", "destination": "/case-studies.html" },
     { "source": "/business-development", "destination": "/business-development.html" },
     { "source": "/deal-origination", "destination": "/deal-origination.html" },
-    { "source": "/book-a-call", "destination": "/book-a-call.html" }
+    { "source": "/book-a-call", "destination": "/book-a-call.html" },
+    { "source": "/business-professional-services", "destination": "/business-professional-services.html" },
+    { "source": "/commercial-advisory", "destination": "/commercial-advisory.html" },
+    { "source": "/commercial-finance", "destination": "/commercial-finance.html" },
+    { "source": "/data-licensing", "destination": "/data-licensing.html" },
+    { "source": "/energy-infrastructure", "destination": "/energy-infrastructure.html" },
+    { "source": "/engineering-technical", "destination": "/engineering-technical.html" },
+    { "source": "/financial-services-private-capital", "destination": "/financial-services-private-capital.html" },
+    { "source": "/healthcare-lifescience", "destination": "/healthcare-lifescience.html" },
+    { "source": "/industrial-manufacturing", "destination": "/industrial-manufacturing.html" },
+    { "source": "/logistics-supplychain", "destination": "/logistics-supplychain.html" },
+    { "source": "/privacy", "destination": "/privacy.html" },
+    { "source": "/technology-software", "destination": "/technology-software.html" }
   ]
 }
