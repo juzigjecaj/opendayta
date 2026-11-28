@@ -1,8 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://opendayta.vercel.app/</loc></url>
-  <url><loc>https://opendayta.vercel.app/business-development.html</loc></url>
-  <url><loc>https://opendayta.vercel.app/deal-origination.html</loc></url>
-  <url><loc>https://opendayta.vercel.app/case-studies.html</loc></url>
-  <url><loc>https://opendayta.vercel.app/book-a-call.html</loc></url>
+  <url><loc>https://www.opendayta.com/</loc></url>
+  <url><loc>https://www.opendayta.com/book-a-call</loc></url>
+  <url><loc>https://www.opendayta.com/business-development</loc></url>
+  <url><loc>https://www.opendayta.com/business-professional-services</loc></url>
+  <url><loc>https://www.opendayta.com/case-studies</loc></url>
+  <url><loc>https://www.opendayta.com/commercial-advisory</loc></url>
+  <url><loc>https://www.opendayta.com/commercial-finance</loc></url>
+  <url><loc>https://www.opendayta.com/data-licensing</loc></url>
+  <url><loc>https://www.opendayta.com/deal-origination</loc></url>
+  <url><loc>https://www.opendayta.com/energy-infrastructure</loc></url>
+  <url><loc>https://www.opendayta.com/engineering-technical</loc></url>
+  <url><loc>https://www.opendayta.com/financial-services-private-capital</loc></url>
+  <url><loc>https://www.opendayta.com/healthcare-lifescience</loc></url>
+  <url><loc>https://www.opendayta.com/industrial-manufacturing</loc></url>
+  <url><loc>https://www.opendayta.com/logistics-supplychain</loc></url>
+  <url><loc>https://www.opendayta.com/privacy</loc></url>
+  <url><loc>https://www.opendayta.com/technology-software</loc></url>
 </urlset>
